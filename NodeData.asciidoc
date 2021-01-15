@@ -9,7 +9,4 @@ in the node, we store variables such as:
 * geo_location - used to give each node a location in space 
 * info - unused variable
 
-each veriable has a get_name_of_veriable() function and a set_name_of_function(data) function
-  
-
-
+each veriable has a get_name_of_veriable() function and a set_name_of_function(data) function.
