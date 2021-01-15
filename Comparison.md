@@ -8,7 +8,14 @@ we tested 3 main functions from the GraphAlgo class:
 
 Using the NetworkX library there is no option to use the connected_component function so the data there is missing.
 
-and here are the results of our test in seconds: 
+The tests were run with the following system specs:
+
+* Processor: AMD Ryzen 7 4800H 2.9GHz
+* Ram: 16GB
+* System type: Windows 10, 64-bit
+
+
+and here are the results for our test in seconds: 
 
 
 <a href="https://ibb.co/sbGWjZr"><img src="https://i.ibb.co/bQZb1kn/10Nodes.png" alt="10Nodes" border="0"></a>
